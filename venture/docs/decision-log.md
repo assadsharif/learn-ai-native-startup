@@ -1,0 +1,33 @@
+# Decision log
+
+One row per decision. A change of mind is a new dated row, never a rewrite.
+
+**Who decided** is one of: *Me*, *Rail* (a rule of the academy), *Default I kept* (an academy default), or *My AI's suggestion I accepted*.
+
+| Date | Decision | Options considered | Who decided | Why | Evidence | What would change it |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | Step 1: build Ledger Desk (working name) in the academy, and keep Stockroom Inventory as my long-term idea | Ledger Desk first, then a Domain Switch Fork; or Stockroom Inventory from the start | My AI's suggestion I accepted | Stockroom Inventory has not been tested with real customers yet, so I learn the whole path on Ledger Desk first | None from customers yet | Customer interviews that validate Stockroom Inventory |
+| 2026-12-26 | Step 1: how my co-founder works with me, as written in `venture/CLAUDE.md` | The academy's wording only; or the academy's wording plus my own five rules and approval before any deletion, install or removal | Me | My biggest fear is building for months what nobody needs, and working alone I sometimes don't know what to do first | My own experience | The rules slow the work down without catching mistakes |
+| 2026-12-26 | Step 1: Ledger Desk's first job is that a small shop's owner records sales and expenses daily and sees at the end of the month what the shop earned | A. monthly earnings from daily sales and expenses; B. a customer credit (udhaar) book; C. stock and purchasing | Me | One customer and one problem keep the interviews clear. B is a separate problem, and C belongs to Stockroom Inventory | One shop owner only, and what I saw there was the time spent writing up items and credit | Interviews show that owners care more about another problem |
+| 2026-12-26 | Step 1: go on with Ledger Desk after 10 owner interviews only if the go or stop conditions below are met | Build anyway; change the customer or the problem; stop | Me | Customer evidence matters more than my attachment to the idea | None yet: the numbers are my own thresholds | A reason found before the interviews start, never a weak result after them |
+
+## Step 1: co-founder interview summary (2026-12-26)
+
+**What we agree on**
+
+1. **Customer:** the owner of a small shop who keeps the books by hand in a register and has little to do with software.
+2. **First job:** the owner records sales and expenses every day, and at the end of the month sees what the shop earned. Customer credit (udhaar) and stock are out for now.
+3. **What we have seen:** one owner of one dairy and grocery shop, and nobody else. That owner spends about 2 to 3 hours a day writing up items and credit, and gave up an app because it was hard to understand. This is a single observation, not evidence validated with 10 customers.
+4. **Advantage:** none yet. It has to come from working closely with customers.
+5. **Go or stop:** after 10 interviews, go on only if at least:
+   - 4 owners say, before being asked, that not knowing their monthly earnings is a problem for them;
+   - 3 owners have already spent time or money on solving the problem of understanding their monthly sales, expenses or earnings;
+   - 2 owners make a written commitment at an agreed price, or pay in advance.
+
+   If not, review the evidence, revise the customer or the problem where it points to another, and run one more focused round. If that fails too, stop Ledger Desk.
+
+**Three biggest unknowns**
+
+1. Do owners care enough about monthly earnings, when the trouble we saw was writing up items and credit?
+2. Will they trust an AI assistant with their business data, and keep recording every day?
+3. Will they pay, and how much? The price for customers is unknown.

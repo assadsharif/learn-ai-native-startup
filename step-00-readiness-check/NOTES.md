@@ -1,7 +1,7 @@
 Done when: I have completed the Academy, built and tested Ledger Desk, and validated my long-term startup idea, Stockroom Inventory, with real customers.
 
 Route: On my own
-Hours: in class 4 · at home 8 · with real people 4 · total 12
+Hours: in class 4 · at home 8 · with real people 4 · total 16
 
 # Step 00 notes: Are You Ready? Readiness Check
 

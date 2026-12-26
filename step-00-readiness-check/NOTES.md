@@ -1,7 +1,7 @@
-Done when: <!-- your own sentence -->
+Done when: I have completed the Academy, built and tested Ledger Desk, and validated my long-term startup idea, Stockroom Inventory, with real customers.
 
-Route: <!-- Semester edition / Fast track / On my own -->
-Hours: in class ___ · at home ___ · with real people ___ · total ___
+Route: On my own
+Hours: in class 4 · at home 8 · with real people 4 · total 12
 
 # Step 00 notes: Are You Ready? Readiness Check
 
@@ -61,6 +61,10 @@ Working arrangement: Solo founder.
 
 ### 3. Branch, commit and push in GitHub Desktop
 
+- Commit: `step-00: readiness check`, made and pushed by me in GitHub Desktop.
+- Tag: `step-00-done`, on the same commit.
+- Result: both show on my fork's GitHub page. Claude made neither.
+
 ### 4. Deploy a Worker that reads a Neon table
 
 ### 5. Explain an agent loop, a tool and an MCP server
@@ -68,12 +72,6 @@ Working arrangement: Solo founder.
 ### 6. Write an Agent Skill that Claude picks at the right time
 
 ### 7. Build a golden set and price a model call
-
-Done when: I have completed the Academy, built and tested Ledger Desk, and validated my long-term startup idea, Stockroom Inventory, with real customers.
-
-Route: On my own
-
-Hours: in class ___ · at home ___ · with real people ___ · total 20 hours/week
 
 ## Where I start
 

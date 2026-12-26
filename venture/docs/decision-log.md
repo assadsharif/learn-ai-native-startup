@@ -31,3 +31,5 @@ One row per decision. A change of mind is a new dated row, never a rewrite.
 1. Do owners care enough about monthly earnings, when the trouble we saw was writing up items and credit?
 2. Will they trust an AI assistant with their business data, and keep recording every day?
 3. Will they pay, and how much? The price for customers is unknown.
+
+| 2026-12-26 | Step 2: the worker stops at 5 turns or $0.05, whichever comes first | Option 1: 3 turns, $0.02, because it limits costs but may stop before recovery; Option 2: 5 turns, $0.05, because it allows a normal run and room for retries | Default I kept | A normal run takes 2 turns, and the limits provide room for a failed tool call while keeping spending bounded | None yet: no real run | I will reconsider after inspecting real traces, actual cost per task, and whether the worker needs more turns or spending than expected |

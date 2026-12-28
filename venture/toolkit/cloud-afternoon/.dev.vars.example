@@ -1,0 +1,5 @@
+# Copy to .dev.vars (git-ignored). scripts/setup-db.mjs writes the real values.
+# The Worker's role: reads and adds notes, can't bypass row-level security.
+DATABASE_URL="postgresql://toolkit_worker:PASSWORD@HOST/neondb?sslmode=require"
+# The table's owner: only the wall tests use it, never the Worker.
+OWNER_DATABASE_URL="postgresql://toolkit_owner:PASSWORD@HOST/neondb?sslmode=require"

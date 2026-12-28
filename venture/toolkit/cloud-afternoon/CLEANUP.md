@@ -1,0 +1,13 @@
+# Cleanup
+
+Everything Step 5 creates, and how I delete it myself. All data in it is made up. A row says "Gone" only after a check.
+
+| #   | Resource                                                                                                                                   | Where                     | How I delete it                                                     | How it is checked                                          | Status                                                                                                                                    |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Worker `ledger-desk-toolkit`, with its Durable Object class `CompanyCounter`, the counters and the `DATABASE_URL` secret                   | Second Cloudflare account | Dashboard: Workers & Pages, `ledger-desk-toolkit`, Settings, Delete | `/hello` no longer answers, and the Worker is off the list | Deployed 2026-12-28 at 15:27 UTC. I deleted it at 15:34 UTC. Gone: off the Workers list, no Durable Object left, and `/hello` answers 404 |
+| 2   | Neon project `ledger-desk-toolkit` (`wispy-resonance-72899100`), with its table `notes` and the roles `toolkit_owner` and `toolkit_worker` | Neon, organization Newzo  | Console: the project, Settings, Delete project                      | The project is off the list                                | Created 2026-12-28. I deleted it by 15:37 UTC. Gone: off the project list                                                                 |
+| 3   | `.dev.vars` and `.dev.vars.worker`, with the roles' connection strings                                                                     | This folder, git-ignored  | Delete both files, after 2                                          | Both files are gone                                        | Created 2026-12-28. I deleted them by 15:49 UTC. Gone: neither file is in the folder                                     |
+
+Not to be deleted: the Neon project `learn-mcp-step-18`, every other Worker, and the billing notification, which stays on for the account.
+
+With the database gone, `npm run test:wall` can't run any more. To run it again: create a Neon project, run `scripts/setup-db.mjs` with its `ADMIN_DATABASE_URL`, then the tests. `npm test` needs no database.

@@ -1,9 +1,10 @@
+import { readFileSync } from "node:fs";
 import type Anthropic from "@anthropic-ai/sdk";
 import { expect, test, vi } from "vitest";
 import { CAPS, costOf, runWorker, type CallModel } from "../src/loop.ts";
 import { lookupCategories } from "../src/tool.ts";
 
-// These model answers are written by hand. No test here uses a key or the network.
+// Most model answers here are written by hand; the last two tests replay the real run. No test uses a key or the network.
 const usage = { input_tokens: 800, output_tokens: 100 };
 
 const message = (stop_reason: string, content: unknown[], used = usage) =>
@@ -122,4 +123,29 @@ test("an answer cut off by max_tokens is not reported as an answer", async () =>
   const result = await runWorker("task", callModel, { lookupCategories });
 
   expect(result).toMatchObject({ stopped: "incomplete", answer: null });
+});
+
+// The model's own answers, saved by src/run.ts from one real run.
+const recorded = JSON.parse(readFileSync(new URL("./recorded-run.json", import.meta.url), "utf8")) as Anthropic.Message[];
+
+test("replaying the real run calls the tool once with the right input and stops for the answer", async () => {
+  const tool = vi.fn(lookupCategories);
+  const { callModel, sent } = fakeModel(...recorded);
+
+  const result = await runWorker("task", callModel, { lookupCategories: tool });
+
+  expect(tool.mock.calls).toEqual([[{ direction: "money_out" }]]);
+  expect(sent).toHaveLength(recorded.length);
+  expect(result.stopped).toBe("answered");
+  expect(result.answer).toContain("5000 Ingredients");
+});
+
+test("the real tool request, repeated for ever, stops at the turn cap with a clear reason", async () => {
+  const { callModel, sent } = fakeModel(recorded[0]!);
+
+  const result = await runWorker("task", callModel, { lookupCategories });
+
+  expect(sent).toHaveLength(5);
+  expect(result.stopped).toBe("turn_cap");
+  expect(result.detail).toContain("cap 5");
 });

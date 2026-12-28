@@ -1,0 +1,79 @@
+[
+  {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011CiU2916vVzC7qYWcgKdBV",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "This is a payment out (DR), so I'll look up the money_out categories."
+      },
+      {
+        "type": "tool_use",
+        "id": "toolu_01PRxVAherrKEB2MvrZJR5LH",
+        "name": "lookupCategories",
+        "input": {
+          "direction": "money_out"
+        },
+        "caller": {
+          "type": "direct"
+        }
+      }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 537,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 77,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011CiU2953K6z3MUyDZRjYfo",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "**Suggested category: 5000 Ingredients**\n\nMETRO FLOUR SUPPLY is a flour supplier, and flour is listed under the Ingredients category. A payment of 4,250.00 to a flour supplier is most likely a stock purchase for the bakery's baking ingredients."
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 777,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 98,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+]

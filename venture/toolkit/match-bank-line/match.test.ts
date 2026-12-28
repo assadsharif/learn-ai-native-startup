@@ -2,7 +2,8 @@ import { expect, test } from "vitest";
 import { matchBankLine, type BankLine, type RecordedTransaction } from "./match.ts";
 
 // One test per case in SPEC.md, with the same numbers. Amounts are in the smallest unit: 500_000 is Rs. 5,000.
-// The founder set the results of cases 1 to 6. Claude wrote these tests, at the founder's request.
+// The founder set the results of cases 1 to 6, and the rules behind cases 15 to 17. Claude wrote these tests, at the
+// founder's request.
 const bank = (fields: Partial<BankLine> = {}): BankLine => ({
   amount: 500_000,
   currency: "PKR",
@@ -51,9 +52,12 @@ test("case 6: the same number in another currency is reported, not matched", () 
 });
 
 test.each(["2026-12-27", "2027-01-02"])("case 7: exactly 3 days apart (%s) is still a match", (date) => {
-  const transaction = recorded("A", { date });
+  const transaction = recorded("A", { date, reference: "REF-107" });
 
-  expect(matchBankLine(bank({ date: "2026-12-30" }), [transaction])).toEqual({ status: "matched", transaction });
+  expect(matchBankLine(bank({ date: "2026-12-30", reference: "REF-107" }), [transaction])).toEqual({
+    status: "matched",
+    transaction,
+  });
 });
 
 test.each(["2026-12-26", "2027-01-03"])("case 8: 4 days apart (%s) is no match", (date) => {
@@ -72,16 +76,17 @@ test("case 10: a transaction with the same reference doesn't win over one withou
   expect(matchBankLine(bank({ reference: "REF-110" }), transactions)).toEqual({ status: "ambiguous", transactions });
 });
 
-test.each([" ref-111 ", "", "  "])("case 11: the recorded reference '%s' doesn't stop a match", (reference) => {
-  const transaction = recorded("A", { reference });
+test("case 11: capital letters and spaces at the ends don't make a reference different", () => {
+  const transaction = recorded("A", { reference: " ref-111 " });
 
   expect(matchBankLine(bank({ reference: "REF-111" }), [transaction])).toEqual({ status: "matched", transaction });
 });
 
 test("case 12: a match in the bank line's own currency comes before a currency mismatch", () => {
-  const dollars = recorded("B", { currency: "USD" });
+  const rupees = recorded("A", { reference: "REF-112" });
+  const dollars = recorded("B", { currency: "USD", reference: "REF-112" });
 
-  expect(matchBankLine(bank({ currency: "USD" }), [recorded("A"), dollars])).toEqual({
+  expect(matchBankLine(bank({ currency: "USD", reference: "REF-112" }), [rupees, dollars])).toEqual({
     status: "matched",
     transaction: dollars,
   });
@@ -100,4 +105,47 @@ test.each([
   expect(() => matchBankLine(bank(bad), [])).toThrow(field);
   // In a recorded transaction, the error also says which one.
   expect(() => matchBankLine(bank(), [recorded("TX-9", bad)])).toThrow(new RegExp(`TX-9.*${field}|${field}.*TX-9`));
+});
+
+test.each([
+  ["the recorded one has none", "REF-115", undefined],
+  ["the recorded one is empty", "REF-115", "  "],
+  ["the recorded one is null", "REF-115", null],
+  ["the bank line has none", undefined, "REF-115"],
+  ["neither has one", undefined, undefined],
+])("case 15: a single candidate needs the owner's confirmation when %s", (_when, onBankLine, onRecorded) => {
+  // The 8 December payment could be hiding a forgotten payment of the same amount on 10 December.
+  const transaction = recorded("A", { date: "2026-12-08", reference: onRecorded });
+
+  expect(matchBankLine(bank({ reference: onBankLine }), [transaction])).toEqual({
+    status: "needs_confirmation",
+    transaction,
+  });
+});
+
+test("case 16: pkr and PKR are the same currency", () => {
+  const transaction = recorded("A", { reference: "REF-116" });
+
+  expect(matchBankLine(bank({ currency: "pkr", reference: "REF-116" }), [transaction])).toEqual({
+    status: "matched",
+    transaction,
+  });
+});
+
+test.each([
+  ["currency", { currency: undefined }],
+  ["currency", { currency: "" }],
+  ["currency", { currency: "Rs." }],
+  ["direction", { direction: "DR" }],
+  ["direction", { direction: undefined }],
+  ["reference", { reference: 101 }],
+])("case 17: a bad %s is an error, never a result (%o)", (field, values) => {
+  const bad = values as Partial<BankLine>; // wrong on purpose: real data doesn't always follow the types
+
+  expect(() => matchBankLine({ ...bank(), ...bad }, [])).toThrow(field);
+  // One bad recorded transaction stops everything, even beside a good match.
+  const good = recorded("A", { reference: "REF-117" });
+  expect(() => matchBankLine(bank({ reference: "REF-117" }), [good, { ...recorded("TX-9"), ...bad }])).toThrow(
+    new RegExp(`TX-9.*${field}`),
+  );
 });

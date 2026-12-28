@@ -11,7 +11,7 @@ const PRICE = { input: 0.1, output: 0.5 };
 export type CallModel = (messages: Anthropic.MessageParam[]) => Promise<Anthropic.Message>;
 export type Tools = Record<string, (input: unknown) => string>;
 
-export type StopReason = "answered" | "turn_cap" | "dollar_cap" | "api_error" | "incomplete";
+export type StopReason = "answered" | "turn_cap" | "dollar_cap" | "api_error" | "tool_failed" | "incomplete";
 
 // One row per model call: what it used, what it cost, and why the model stopped.
 export interface TraceCall {
@@ -89,8 +89,13 @@ export async function runWorker(
     };
     calls.push(call);
 
-    // The model finished: its text is the answer.
+    // The model finished: its text is the answer, unless its last tool request failed. Then the answer is a guess,
+    // and a wrong category would corrupt the books, so hold it back (decision log, step 2).
     if (response.stop_reason === "end_turn") {
+      const lastTools = calls.findLast((earlier) => earlier.tools.length > 0)?.tools ?? [];
+      if (lastTools.some((tool) => tool.failed)) {
+        return stop("tool_failed", "A tool failed, so no category is suggested. Please try again or contact support.");
+      }
       const answer = response.content.map((block) => (block.type === "text" ? block.text : "")).join("");
       return stop("answered", "The model gave its answer.", answer);
     }

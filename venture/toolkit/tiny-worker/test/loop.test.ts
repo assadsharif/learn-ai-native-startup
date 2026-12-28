@@ -79,14 +79,25 @@ test("one call can pass the dollar cap, but no other call starts after it", asyn
 test.each([
   ["bad input", askTool({ direction: "sideways" })],
   ["an unknown tool", askTool({}, "deleteEverything")],
-])("%s is reported to the model as an error, and the model can recover", async (_name, badCall) => {
-  const { callModel, sent } = fakeModel(badCall, answer("I could not look it up"));
+])("%s is reported to the model as an error, and a guess after it is held back", async (_name, badCall) => {
+  const { callModel, sent } = fakeModel(badCall, answer("Probably 5000 Ingredients"));
 
   const result = await runWorker("task", callModel, { lookupCategories });
 
   expect(sent[1]?.at(-1)?.content).toMatchObject([{ type: "tool_result", is_error: true }]);
-  expect(result.stopped).toBe("answered");
+  expect(result).toMatchObject({ stopped: "tool_failed", answer: null });
+  expect(result.detail).toContain("A tool failed");
+  // The guess must not reach the shop owner through any field.
+  expect(JSON.stringify(result)).not.toContain("Probably");
   expect(result.calls[0]?.tools[0]?.failed).toBe(true);
+});
+
+test("a tool that fails once and then works still gives an answer", async () => {
+  const { callModel } = fakeModel(askTool({ direction: "sideways" }), askTool(), answer("5000 Ingredients"));
+
+  const result = await runWorker("task", callModel, { lookupCategories });
+
+  expect(result).toMatchObject({ stopped: "answered", answer: "5000 Ingredients" });
 });
 
 test("a tool that always fails still ends at the turn cap", async () => {

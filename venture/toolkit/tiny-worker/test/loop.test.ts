@@ -1,7 +1,8 @@
 import { readFileSync } from "node:fs";
 import type Anthropic from "@anthropic-ai/sdk";
 import { expect, test, vi } from "vitest";
-import { CAPS, costOf, runWorker, type CallModel } from "../src/loop.ts";
+import { CAPS, runWorker, type CallModel } from "../src/loop.ts";
+import { costOf } from "../src/prices.ts";
 import { lookupCategories } from "../src/tool.ts";
 
 // Most model answers here are written by hand; the last two tests replay the real run. No test uses a key or the network.

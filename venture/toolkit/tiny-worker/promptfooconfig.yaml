@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: The tiny worker on the founder's golden set, on two models
+
+prompts:
+  - "{{bankLine}}"
+
+providers:
+  - id: file://./provider.ts
+    label: sonnet-5-6
+    config:
+      model: claude-sonnet-5-6
+  - id: file://./provider.ts
+    label: haiku-5-5
+    config:
+      model: claude-haiku-5-5
+
+tests: file://./eval/tests.ts
+
+defaultTest:
+  assert:
+    # Code decides whether the category is right. Only this counts in the score.
+    - type: javascript
+      metric: category
+      value: file://./eval/check-category.ts
+    # A judge grades the reason, which code can't check. Weight 0 keeps it out of the score.
+    - type: llm-rubric
+      metric: reason
+      weight: 0
+      provider: file://./judge.ts
+      value: |
+        Grade only the REASON a bookkeeping assistant gives for its category, not the category itself.
+        The bank line was: {{bankLine}} (DR is money out, CR is money in).
+        The assistant was given this list, so quoting it is not an invented fact: 5000 Ingredients (flour, sugar, butter,
+        yeast), 5100 Packaging (boxes, bags, labels), 6000 Rent (shop rent), 6100 Utilities (electricity, gas, water),
+        6200 Equipment repairs (oven and mixer servicing), 4000 Counter sales (walk-in customers), 4100 Catering orders
+        (advance and bulk orders). ASK means that the owner must decide.
+        - score 1, "sound": it follows from the bank line and supports the category given, with no invented fact.
+        - score 0.5, "weak": it is vague, or states a guess as if it were known.
+        - score 0, "wrong": it contradicts the bank line, invents a fact, or doesn't support the category given.
+        Set pass to true only for score 1. Start your reason with the word sound, weak or wrong.
+
+commandLineOptions:
+  cache: false
+  share: false
+  maxConcurrency: 4

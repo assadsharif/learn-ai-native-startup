@@ -1,11 +1,8 @@
 import type Anthropic from "@anthropic-ai/sdk";
+import { costOf, type Model } from "./prices.ts";
 
 // The founder's caps (venture/docs/decision-log.md, step 2).
 export const CAPS = { maxTurns: 5, maxDollars: 0.05 };
-
-// Claude Haiku 5.5, dollars per million tokens, for prompts up to 100,000 tokens (checked 2026-12-26):
-// https://platform.claude.com/docs/en/about-claude/pricing
-const PRICE = { input: 0.1, output: 0.5 };
 
 // The model and the tools are passed in, so a test can replace the model with saved answers.
 export type CallModel = (messages: Anthropic.MessageParam[]) => Promise<Anthropic.Message>;
@@ -32,16 +29,12 @@ export interface RunResult {
   calls: TraceCall[];
 }
 
-// The API reports the tokens it billed, so the cost is worked out from them after each call.
-export function costOf(usage: { input_tokens: number; output_tokens: number }): number {
-  return (usage.input_tokens * PRICE.input + usage.output_tokens * PRICE.output) / 1_000_000;
-}
-
 export async function runWorker(
   task: string,
   callModel: CallModel,
   tools: Tools,
   caps = CAPS,
+  model: Model = "claude-haiku-5-5", // sets the price of each call
 ): Promise<RunResult> {
   // The model remembers nothing between calls, so every call resends this whole conversation.
   const messages: Anthropic.MessageParam[] = [{ role: "user", content: task }];
@@ -76,7 +69,7 @@ export async function runWorker(
       return stop("api_error", `Model call ${calls.length + 1} failed: ${name ?? "Error"} ${status ?? ""}`.trim());
     }
 
-    const dollars = costOf(response.usage);
+    const dollars = costOf(response.usage, model);
     totalDollars += dollars;
     const call: TraceCall = {
       turn: calls.length + 1,

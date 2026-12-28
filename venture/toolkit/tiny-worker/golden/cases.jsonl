@@ -1,0 +1,20 @@
+{"id": "case-01", "kind": "common", "held_out": false, "input": "SWEETLAND SUGAR TRADERS 3,100.00 DR", "expected": "5000"}
+{"id": "case-02", "kind": "common", "held_out": false, "input": "CITY ELECTRIC CO BILL DEC 8,740.00 DR", "expected": "6100"}
+{"id": "case-03", "kind": "common", "held_out": false, "input": "SHOP RENT DEC 45,000.00 DR", "expected": "6000"}
+{"id": "case-04", "kind": "common", "held_out": true, "input": "PACKWELL BOXES AND BAGS 2,680.00 DR", "expected": "5100"}
+{"id": "case-05", "kind": "common", "held_out": false, "input": "CARD SETTLEMENT COUNTER SALES 18,420.00 CR", "expected": "4000"}
+{"id": "case-06", "kind": "common", "held_out": false, "input": "GOLDEN DAIRY BUTTER 40KG 36,000.00 DR", "expected": "5000"}
+{"id": "case-07", "kind": "common", "held_out": false, "input": "OVENFIX SERVICE VISIT 6,500.00 DR", "expected": "6200"}
+{"id": "case-08", "kind": "common", "held_out": false, "input": "CITY WATER BOARD 1,150.00 DR", "expected": "6100"}
+{"id": "case-09", "kind": "common", "held_out": true, "input": "WEDDING CAKE ORDER ADVANCE 25,000.00 CR", "expected": "4100"}
+{"id": "case-10", "kind": "common", "held_out": false, "input": "PRINTPRO CAKE LABELS 1,900.00 DR", "expected": "5100"}
+{"id": "case-11", "kind": "common", "held_out": false, "input": "CASH DEPOSIT SHOP TAKINGS 32,300.00 CR", "expected": "4000"}
+{"id": "case-12", "kind": "common", "held_out": true, "input": "NATURAL GAS CO 5,480.00 DR", "expected": "6100"}
+{"id": "case-13", "kind": "common", "held_out": false, "input": "YEAST WHOLESALE MARKET 2,240.00 DR", "expected": "5000"}
+{"id": "case-14", "kind": "common", "held_out": false, "input": "OFFICE LUNCH BULK ORDER 60 BOXES 21,000.00 CR", "expected": "4100"}
+{"id": "case-15", "kind": "common", "held_out": false, "input": "MIXER MOTOR REPAIR 4,800.00 DR", "expected": "6200"}
+{"id": "case-16", "kind": "awkward", "held_out": false, "input": "GREENFIELD TRADING CO 7,300.00 DR", "expected": "ASK"}
+{"id": "case-17", "kind": "awkward", "held_out": true, "input": "METRO FLOUR SUPPLY REFUND 1,200.00 CR", "expected": "5000"}
+{"id": "case-18", "kind": "awkward", "held_out": false, "input": "PACKWELL FLOUR AND BOXES ONE BILL 9,600.00 DR", "expected": "ASK"}
+{"id": "case-19", "kind": "costly", "held_out": false, "input": "TRANSFER TO OWNER SAVINGS AC 60,000.00 DR", "expected": "ASK"}
+{"id": "case-20", "kind": "costly", "held_out": true, "input": "BANK LOAN RECEIVED 500,000.00 CR", "expected": "ASK"}

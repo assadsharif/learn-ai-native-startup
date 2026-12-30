@@ -1,0 +1,26 @@
+# The Governance Policy: who has authority over this record. The intake
+# interview replaces `human:you` with real handles. `public` is implicit;
+audiences:
+  internal:
+    description: Ledger Desk founder and expert. Customers are not included.
+version: "0.1"
+# Owner for documents under knowledge/rules/ (the founder's role until an
+# expert joins; then this becomes human:expert).
+ownership:
+  - scope:
+      paths: [rules]
+    owner: human:founder
+approval_authorities:
+  - actors: [human:founder]
+  # Scoped rule: the deepest matching path wins, so for every document under
+  # knowledge/rules/ the founder's role is the only approval authority.
+  - scope:
+      paths: [rules]
+    actors: [human:founder]
+# Whoever may approve a document may also be named in its `verified`, as somebody
+# who checked the text. To let others review and not approve, name them all here,
+# in one list:
+#verification_authorities:
+#  - actors: [human:omar]
+takedown_authorities:
+  actors: [human:founder]

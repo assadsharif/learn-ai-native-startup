@@ -16,7 +16,11 @@ ksor:
 
 Opening (cash + bank + mobile money) + came in − went out − drawings = closing.
 
-**Where the rule comes from.** Tax law stops a personal expense from being deducted for income tax: the Income Tax Ordinance, 2001, s.21(h) allows no deduction for "any personal expenditures incurred by the person" in computing income from business.[^ito-2001] The section limits a tax deduction; it does not say how drawings are shown in a statement. The separate drawings line in our statement is our judgment: there is no primary source for it.
+**Where the rule comes from.**
+
+**Law.** The Income Tax Ordinance, 2001, s.21(h) provides that, except as otherwise provided in this Ordinance, no deduction shall be allowed in computing income under the head "Income from Business" for "any personal expenditures incurred by the person".[^ito-2001] The section limits a tax deduction, subject to the exceptions in the Ordinance; it does not say how drawings are shown in a statement.
+
+**Our judgment.** The separate drawings line in our statement is our judgment, not law: there is no primary source for it.
 
 **Where it applies.** Section 21(h) is a Pakistan tax rule. The drawings line is our own way of presenting the movement so that closing cash matches the drawer, for every month.
 

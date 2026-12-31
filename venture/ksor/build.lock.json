@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "build_id": "sha256:2dc44d327011bd862fe49ba14226ec9ab98f2df74e03a903da682f43e9d0ef15",
+  "build_id": "sha256:e296248a9b27a06ac69da43939e2c0900f36fa590bbfe450418579fa95ba2600",
   "ksor_version": "0.0.86",
   "okf": {
     "version": "0.2",
@@ -8,8 +8,8 @@
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
   "source_commit": "bb4b9932b45a7c59246005110c9d064d90e4c3b8",
-  "dirty": false,
-  "as_of": "2026-12-30T11:55:55.439Z",
+  "dirty": true,
+  "as_of": "2026-12-31T07:24:36.112Z",
   "drafts": "hidden",
   "instance_sha256": "29845bf4aa1a08e3909d610c76489239fff67914bcc7794fa5a3343fc6ab9f88",
   "policy_sha256": "3b396e45b475e4443c7516a80559460ae23c8a83bfb65d2060484501fc34960e",
@@ -33,7 +33,7 @@
   "documents": [
     {
       "path": "rules/rule-01-personal-expense-and-drawings.md",
-      "sha256": "f89a46f0a933bd1aca77d6fac7b0b7acffa62e6dc68efdc34077a43b7055b871",
+      "sha256": "e969db09bc29ef4b9e942479de56e2376e92ff2b05c1b46536a1be59d11e340c",
       "status": "draft",
       "audience": [
         "internal"
@@ -60,7 +60,7 @@
     },
     {
       "path": "rules/rule-04-stock-purchases.md",
-      "sha256": "c206c3f906a6f5b07baef5ab0468d2651ba6e9dc5488d433d6568a4e04a98fa7",
+      "sha256": "bd3fb0994facc1f8d242f4f89e553e3ed038fc885553d426e4e220541590a24d",
       "status": "draft",
       "audience": [
         "internal"
@@ -96,7 +96,7 @@
     },
     {
       "path": "rules/rule-08-closing-balances-reconciled.md",
-      "sha256": "abba4e0745b0400ca6d43f417c941545fa2b7cb1f0e4af99240c1317b30d8d8a",
+      "sha256": "745ac6553f8a11d533ffe8a0619869c142e9e7bf18b5a3defaf4292acd668f10",
       "status": "draft",
       "audience": [
         "internal"
@@ -105,7 +105,7 @@
     },
     {
       "path": "rules/rule-09-records-kept-six-years.md",
-      "sha256": "6451ea8d01ec3a4523002db7eec648307ba6749cea620b47c217268af188560e",
+      "sha256": "f13ec7a348c27ee97e84e1bd48f8d0ddf2ae7ac7298989ccb661cb2b76705ad5",
       "status": "draft",
       "audience": [
         "internal"
@@ -221,7 +221,7 @@
     },
     {
       "path": "rules/index.md",
-      "sha256": "e9a739e7d71279eb5959c10126854ac5641ee4376e00a40695361373b3bb66ca"
+      "sha256": "a46da4e5ef27337a8d6ae8a2b2eb028a213007627af61a0fb28240b0774242a9"
     }
   ],
   "bundles": [

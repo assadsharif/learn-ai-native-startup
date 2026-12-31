@@ -10,11 +10,11 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
-  approval: { by: "human:founder", at: 2026-12-31T10:04:08Z }
-generated: { by: "opencode/2.2.0", at: 2026-12-31T10:04:08Z }
+  approval: { by: "human:founder", at: 2026-12-31T10:15:54Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T10:15:54Z }
 ---
 
-**Rule.** A payment or receipt that appears in two places — for example in the register and also in the bank or mobile money statement — is counted once. The two lines are matched by amount, date and reference, and the entry is recorded with the sources that prove it. If two separate transactions look alike (same amount), the owner is asked; we do not choose by ourselves.
+**Rule.** A payment or receipt that appears in two places — for example in the register and also in the bank or mobile money statement — is counted once. The two lines are matched when the amount is the same, the date is within 3 days, and the reference is the same when both entries have one. The entry is recorded with the sources that prove it. If two separate transactions look alike (same amount), the owner is asked; we do not choose by ourselves.
 
 **Where the rule comes from.** This is our judgment. There is no primary source for it.[^founder-judgment]
 

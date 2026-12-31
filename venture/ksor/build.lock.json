@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:41d3c8288230f1893c889a3f0e616644471697754a40e9c9f0a87be4f791cbf5",
+  "build_id": "sha256:3edc3d067cf3fcffcf7fa7a01840b00b93a8ab51d1397d2af276c95251a3d4c3",
   "ksor_version": "0.0.86",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "f31e7832e489bef1f3fc5265c45ae914ab0c469f",
+  "source_commit": "48916f7519dd983a94eaf2483a6ef028dfec1ea8",
   "dirty": true,
-  "as_of": "2026-12-31T10:05:15.570Z",
+  "as_of": "2026-12-31T10:16:28.219Z",
   "drafts": "hidden",
   "instance_sha256": "29845bf4aa1a08e3909d610c76489239fff67914bcc7794fa5a3343fc6ab9f88",
   "policy_sha256": "3b396e45b475e4443c7516a80559460ae23c8a83bfb65d2060484501fc34960e",
@@ -176,7 +176,7 @@
     },
     {
       "path": "rules/rule-14-duplicate-entries.md",
-      "sha256": "96b6fe61a82a2888daf84d0b53f3819a7388c5ad87872efc17c77e54d8f703d4",
+      "sha256": "f6cbe1e8655f6259b0a1a7ebb968a479cd2b276cd20d1e92a2bab9d2e3a08aca",
       "status": "stable",
       "audience": [
         "internal"
@@ -272,7 +272,7 @@
     },
     {
       "viewer": "internal",
-      "sha256": "f71b71135ece5f21bf8182f8b431708686ad35028565e0f6274ba96307cd9879",
+      "sha256": "ff05a504c144b962f7a9846b2b73830a9031e9f96f2ff79e0fe9a0c14cfffde7",
       "files": 22
     }
   ]

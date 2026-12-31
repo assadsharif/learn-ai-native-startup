@@ -10,8 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
-  approval: { by: "human:founder", at: 2026-12-31T07:58:35Z }
-generated: { by: "opencode/2.2.0", at: 2026-12-31T07:58:35Z }
+  approval: { by: "human:founder", at: 2026-12-31T10:04:08Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T10:04:08Z }
 ---
 
 **Rule.** A payment or receipt that appears in two places — for example in the register and also in the bank or mobile money statement — is counted once. The two lines are matched by amount, date and reference, and the entry is recorded with the sources that prove it. If two separate transactions look alike (same amount), the owner is asked; we do not choose by ourselves.
@@ -21,3 +21,9 @@ generated: { by: "opencode/2.2.0", at: 2026-12-31T07:58:35Z }
 **Where it applies.** Every monthly statement.
 
 [^founder-judgment]: Founder's judgment for Ledger Desk, 30 December 2026 — not a primary source.
+
+## Example
+
+A Rs 9,000 payment appears in both the register and the bank statement with the same amount, date and reference, so it is counted once in went out with the sources that prove it. Two separate Rs 5,000 payments on the same day look alike, so the owner is asked; the shop does not choose by itself.
+
+**On the statement:** Rs 9,000 counted once (register and bank statement); the two Rs 5,000 entries are in open items until the owner answers.

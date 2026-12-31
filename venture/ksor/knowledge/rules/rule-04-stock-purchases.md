@@ -13,8 +13,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
-  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
-generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
+  approval: { by: "human:founder", at: 2026-12-31T10:04:08Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T10:04:08Z }
 ---
 
 **Rule.** Stock bought is counted in "went out" in the month the money is paid. The separate "stock bought" line is a breakdown of part of that same "went out", not an extra expense, so it is not taken out of "what is left" a second time. We do not count stock or value closing stock.
@@ -32,3 +32,9 @@ generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 [^ito-2001]: Income Tax Ordinance, 2001, FBR consolidated text amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf — s.33.
 
 [^claude-md]: Ledger Desk `venture/CLAUDE.md`, line 6 (an opening bullet, before the "Beachhead" heading) - our own promise, not law. The file has no section named "The promise".
+
+## Example
+
+The shop pays Rs 30,000 for stock in January, so Rs 30,000 is in January went out. The separate stock line shows Rs 30,000 as a breakdown of that same went out, not an extra expense; closing stock is not counted or valued.
+
+**On the statement:** went out includes Rs 30,000; stock bought Rs 30,000 (same amount, not added again).

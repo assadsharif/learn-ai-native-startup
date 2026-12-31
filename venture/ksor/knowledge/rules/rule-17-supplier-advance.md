@@ -10,8 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
-  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
-generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
+  approval: { by: "human:founder", at: 2026-12-31T10:04:08Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T10:04:08Z }
 ---
 
 **Rule.** An advance paid to a supplier is counted in "went out" in the month the money is paid, and it is shown inside the stock purchase line as a sub-line "Stock advance". When the goods arrive later, no amount is counted again: only the memo changes, noting that the stock advance became stock.
@@ -21,3 +21,9 @@ generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 **Where it applies.** The timing is a Pakistan tax rule; the sub-line is ours.
 
 [^ito-2001]: Income Tax Ordinance, 2001, FBR consolidated text amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf — s.33.
+
+## Example
+
+In January the shop pays a Rs 20,000 advance to a supplier: it is counted in January went out inside the stock purchase line as the sub-line "Stock advance". In February the goods arrive: no amount is counted again; only the memo changes to note that the stock advance became stock.
+
+**On the statement:** January went out includes stock purchase - Stock advance Rs 20,000; February memo: stock advance became stock.

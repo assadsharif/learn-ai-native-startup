@@ -8,6 +8,7 @@ Done when: founders.md mein likha hai ke main akela hoon, kya owns karta hoon, k
 - 2026-12-31: the founder checked the law-cited rules against the FBR primary-source texts of the Income Tax Ordinance, 2001 and the Sales Tax Act, 1990 (amended up to 30 June 2026), checked the promise rules against `venture/CLAUDE.md` lines 5, 6 and 7, and recorded the judgment-only rules as founder's judgment with no primary source; Rules 1, 4, 8 and 9 were corrected so each claim matched its source (commit `7ee0fb5`).
 - 2026-12-30: wrote `venture/docs/review-contract.md` version 1 and signed it as founder (Role: Founder, Date: 30 December 2026), covering the pass-or-fail checks, the judgment checks, what the reviewer signs, and what happens when work is rejected; it states that the expert's seat is vacant, leaves the expert/qualified-professional signature blank, and says the founder's signature does not permit a customer to rely on a statement before an expert or qualified professional signs.
 - 2026-12-31: ran `npx ksor build` from `venture/ksor/`: 20 documents admitted for internal only, 0 approved and current for everyone, no draft admitted; exit code 0.
+- 2026-12-31: added an anonymized worked example to each of the twenty rules (numbers only, no real shop or name); the founder re-approved all twenty as human:founder the same day, and `npx ksor build` again admitted 20 for internal only, 0 for everyone, no draft.
 
 ### Rule approvals (2026-12-31)
 

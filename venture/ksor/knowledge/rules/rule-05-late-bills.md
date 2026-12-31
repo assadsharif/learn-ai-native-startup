@@ -10,8 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
-  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
-generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
+  approval: { by: "human:founder", at: 2026-12-31T10:04:08Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T10:04:08Z }
 ---
 
 **Rule.** A bill that arrives late is counted in the month the money was paid, not the month the bill arrives. If the money was paid in this month and the bill arrives later, the payment stays in this month and the bill is attached as a supporting document. If the bill shows a different amount from what was paid, the difference goes on the next statement as a correction line.
@@ -21,3 +21,9 @@ generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 **Where it applies.** The timing is a Pakistan tax rule; the correction line is ours.
 
 [^ito-2001]: Income Tax Ordinance, 2001, FBR consolidated text amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf — s.33.
+
+## Example
+
+In January the owner pays Rs 9,000 for stock; the bill arrives in February showing Rs 9,500. The Rs 9,000 stays in January went out and the bill is attached as a supporting document; the Rs 500 difference goes on the February statement as a correction line.
+
+**On the statement:** January went out includes Rs 9,000; February correction line Rs 500.

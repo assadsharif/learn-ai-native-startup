@@ -13,8 +13,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
-  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
-generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
+  approval: { by: "human:founder", at: 2026-12-31T10:04:08Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T10:04:08Z }
 ---
 
 **Rule.** The records behind every statement - register photos, bills, bank and mobile money statements - are our own required list, not the list in the Income Tax Ordinance, 2001, s.174. We keep them for six years after the end of the tax year they relate to, and longer if any proceeding is pending, until it is finally decided. Records are kept in Pakistan. A registered person making taxable supplies keeps sales tax records at his business premises or registered office, in English or Urdu, in a form and manner that permits ready ascertainment of his tax liability during a tax period, and retains them for six years after the end of the tax period, or until any proceeding is finally decided. The six-year limitation does not apply to records pertaining to income, assets, expenses or transactions to which clause (ii) of sub-section (2) of section 111 applies.
@@ -32,3 +32,9 @@ generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 [^ito-2001]: Income Tax Ordinance, 2001, FBR consolidated text amended up to 30 June 2026, https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf — s.174(1), s.174(3).
 
 [^sta-1990]: Sales Tax Act, 1990, FBR text updated up to 30 June 2026, https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf — s.22(1), s.24.
+
+## Example
+
+The records behind a January statement - register photos, bills, bank and mobile money statements - relate to the tax year ending 30 June 2026 and are kept in Pakistan until 30 June 2032. If a proceeding is pending, they are kept longer, until it is finally decided.
+
+**On the statement:** no new line; the records behind it are kept until 30 June 2032.

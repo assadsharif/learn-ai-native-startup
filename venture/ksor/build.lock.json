@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:e296248a9b27a06ac69da43939e2c0900f36fa590bbfe450418579fa95ba2600",
+  "build_id": "sha256:264fa13c4dbd86349faba4f2e19bb77bab4fa5673ace4e70b820714fa05141d2",
   "ksor_version": "0.0.86",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "bb4b9932b45a7c59246005110c9d064d90e4c3b8",
+  "source_commit": "7ee0fb5d51041a2cd2eddaea251b638b61187b41",
   "dirty": true,
-  "as_of": "2026-12-31T07:24:36.112Z",
+  "as_of": "2026-12-31T07:41:50.490Z",
   "drafts": "hidden",
   "instance_sha256": "29845bf4aa1a08e3909d610c76489239fff67914bcc7794fa5a3343fc6ab9f88",
   "policy_sha256": "3b396e45b475e4443c7516a80559460ae23c8a83bfb65d2060484501fc34960e",
@@ -78,12 +78,14 @@
     },
     {
       "path": "rules/rule-06-no-figure-without-proof.md",
-      "sha256": "5997d459f44f887c3ed28a973b34f81678cee116696b23cd1cc2058df588103f",
-      "status": "draft",
+      "sha256": "080dc4fa1fef0199b5301a3cef96487f63d164ba88726a3401f6ad983a25be15",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-07-month-close-at-cutoff.md",
@@ -232,8 +234,8 @@
     },
     {
       "viewer": "internal",
-      "sha256": "bad87952e0d27490adfc5799718b567940a424d38cf5cb7bb804bda4a1853ba9",
-      "files": 1
+      "sha256": "71d21fbe6a1f272e738b11396fda1cdcd1fb0deb47634de8e47824c80ecc378f",
+      "files": 3
     }
   ]
 }

@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 6: No figure without proof — missing items go on the open items list"
 description: No figure is written without proof; a record missing by the cutoff goes on the open items and exception lists, and no amount is estimated in the statement.
-status: draft
+status: stable
 sources:
   - id: founder-judgment
     resource: "human:founder (founder), 2026-12-30T00:00:00Z"
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T07:38:14Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T07:38:14Z }
 ---
 
 **Rule.** No figure is written without proof. If a record is missing by the cutoff, the item goes on the open items list and the exception list, and no amount is estimated in the statement.

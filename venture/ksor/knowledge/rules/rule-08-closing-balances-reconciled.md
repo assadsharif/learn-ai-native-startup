@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 8: Closing balances are shown separately and reconciled; differences are never plugged"
 description: Opening and closing balances for cash, bank and mobile money are shown separately, checked against the drawer and the accounts, and any difference is shown in an "unexplained difference" line, never plugged.
-status: draft
+status: stable
 sources:
   - id: claude-md
     resource: venture/CLAUDE.md
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:20:42Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:20:42Z }
 ---
 
 **Rule.** The statement shows opening and closing balances for cash, bank and mobile money, each separately. Closing cash is counted from the drawer; closing bank and mobile money balances come from their statements. Opening balances are the previous month's closing balances; in the first month, the owner gives the opening balance. What came in minus what went out is the month's movement, not the drawer balance. When a balance does not reconcile, the difference is shown as "unexplained difference", never plugged into another line.

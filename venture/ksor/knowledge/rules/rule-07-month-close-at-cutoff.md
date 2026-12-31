@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 7: The month closes at the promised data cutoff"
 description: The month closes on the promised data cutoff — data complete by the 3rd means the statement by the 5th working day, otherwise two working days after the data arrives — and data missing at the cutoff goes in the open items box.
-status: draft
+status: stable
 sources:
   - id: claude-md
     resource: venture/CLAUDE.md
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:20:42Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:20:42Z }
 ---
 
 **Rule.** The month closes on the promised data cutoff: if the month's data is complete by the 3rd of the next month, the statement is delivered by the 5th working day; otherwise, within two working days after the data arrives. Data that has not arrived by the cutoff is listed in the open items box and the statement is issued without it.

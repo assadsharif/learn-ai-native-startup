@@ -7,9 +7,9 @@
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "0e021b9ebc9fbb39affa0729271a6196e07dcb83",
-  "dirty": true,
-  "as_of": "2026-12-31T09:23:36.050Z",
+  "source_commit": "f31e7832e489bef1f3fc5265c45ae914ab0c469f",
+  "dirty": false,
+  "as_of": "2026-12-31T09:48:48.571Z",
   "drafts": "hidden",
   "instance_sha256": "29845bf4aa1a08e3909d610c76489239fff67914bcc7794fa5a3343fc6ab9f88",
   "policy_sha256": "3b396e45b475e4443c7516a80559460ae23c8a83bfb65d2060484501fc34960e",

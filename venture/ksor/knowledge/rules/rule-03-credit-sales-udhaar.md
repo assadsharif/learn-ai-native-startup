@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 3: Credit sales (udhaar) are counted when the cash is received"
 description: A credit sale is not counted in "came in" when the goods leave or the bill is made; it is counted in the month the cash is received, and new udhaar is shown in a memo list.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** On a cash-basis statement, a credit sale (udhaar) is not counted in "came in" when the goods leave the shop or when the bill is made. It is counted in "came in" in the month the cash is actually received. Udhaar from an earlier month that is recovered is counted in the month it is received. New udhaar is shown in a memo list of amounts owed, not in "came in".

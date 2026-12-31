@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 1: Personal spending of the owner is not a shop expense (drawings)"
 description: Personal spending of the owner paid from the shop till is drawings, shown as a separate line in the movement after "went out", so the closing balance matches the drawer.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** Personal spending of the owner paid from the shop till is not a shop expense. It is drawings: a separate line in the movement, after "went out", so the closing balance still matches the drawer:

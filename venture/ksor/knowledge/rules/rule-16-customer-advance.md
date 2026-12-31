@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 16: A customer advance is came in when received"
 description: An advance received from a customer before the goods are delivered is counted in "came in" in the month the money is received, on a separate line "Customer advance"; later delivery is a memo only.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** An advance received from a customer before the goods are delivered is counted in "came in" in the month the money is received, on a separate line "Customer advance". When the goods go out next month, no money comes in again and nothing is counted a second time — a memo notes that the advance was settled by the goods.

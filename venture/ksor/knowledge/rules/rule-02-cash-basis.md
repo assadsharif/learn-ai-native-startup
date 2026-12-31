@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 2: Cash basis — counted when received and when paid"
 description: On the cash-basis statement, money counts in "came in" when it arrives and in "went out" when it is paid, not on the invoice date.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** Money is counted in "came in" when it is received, and in "went out" when it is paid — not on the date of the invoice or bill.[^ito-2001]

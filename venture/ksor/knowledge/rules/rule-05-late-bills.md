@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 5: A bill that arrives late belongs to the month the money was paid"
 description: A late-arriving bill is counted in the month the money was paid, not the month the bill arrives; a later bill is a supporting document or a correction line on the next statement.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** A bill that arrives late is counted in the month the money was paid, not the month the bill arrives. If the money was paid in this month and the bill arrives later, the payment stays in this month and the bill is attached as a supporting document. If the bill shows a different amount from what was paid, the difference goes on the next statement as a correction line.

@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:7297ee08e9fe7dc8e3fb6be26a8066dbbcb56eb626d38030469d1509f72822e4",
+  "build_id": "sha256:427b7991880481b616b7e1bceb56282b7696857a33e2db01a7271171be0616a6",
   "ksor_version": "0.0.86",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "5cfe4a6c9ee3c50fa3282103aa2bc14e089c8bc6",
+  "source_commit": "0e021b9ebc9fbb39affa0729271a6196e07dcb83",
   "dirty": true,
-  "as_of": "2026-12-31T09:21:44.052Z",
+  "as_of": "2026-12-31T09:23:36.050Z",
   "drafts": "hidden",
   "instance_sha256": "29845bf4aa1a08e3909d610c76489239fff67914bcc7794fa5a3343fc6ab9f88",
   "policy_sha256": "3b396e45b475e4443c7516a80559460ae23c8a83bfb65d2060484501fc34960e",
@@ -33,48 +33,58 @@
   "documents": [
     {
       "path": "rules/rule-01-personal-expense-and-drawings.md",
-      "sha256": "e969db09bc29ef4b9e942479de56e2376e92ff2b05c1b46536a1be59d11e340c",
-      "status": "draft",
+      "sha256": "a58eae3452a569da4a7d2cef718f3a46b75192e121642de900ce8d606ecfc6fd",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-02-cash-basis.md",
-      "sha256": "e15ce6e59679967741014c32136e10f3d841c77a5cb9350f025411fc225617fc",
-      "status": "draft",
+      "sha256": "9fb467fe4260330e5ded0aff0a90bebcd0aad5ee96482b7f1b1fd21e56211ff3",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-03-credit-sales-udhaar.md",
-      "sha256": "71c89acf1f0af01fdc9d64ef419d77868647e1c9cbfbd95c777bd342d9e1dc7a",
-      "status": "draft",
+      "sha256": "8aad8032fd4ad23ff57b0e7146281eae25042ae192b9328fd0a9f3ee5ad71aec",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-04-stock-purchases.md",
-      "sha256": "bd3fb0994facc1f8d242f4f89e553e3ed038fc885553d426e4e220541590a24d",
-      "status": "draft",
+      "sha256": "02202c77da4576ebd63f9d4b2ba8fb89eec9cb54ec8dd31b6d515d182f3d408f",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-05-late-bills.md",
-      "sha256": "61efb909fd0802649741bdb81bc6d555bb6f9b42694ff6bc295a4a0de3ffb882",
-      "status": "draft",
+      "sha256": "c515814f0749907b84e96e2dcf04f53012fd68c3d5f71833c76c3b362f382d9c",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-06-no-figure-without-proof.md",
@@ -111,12 +121,14 @@
     },
     {
       "path": "rules/rule-09-records-kept-six-years.md",
-      "sha256": "f13ec7a348c27ee97e84e1bd48f8d0ddf2ae7ac7298989ccb661cb2b76705ad5",
-      "status": "draft",
+      "sha256": "2aff1c90f708d93923871fb1787c01c192568a0864bb11b2d1839e1844e7b4ca",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-10-own-account-transfers.md",
@@ -153,12 +165,14 @@
     },
     {
       "path": "rules/rule-13-customer-and-supplier-returns.md",
-      "sha256": "9d68c69708878a052a68a418fd27f6cabe30499f1276e354a0270b42d2ff1af9",
-      "status": "draft",
+      "sha256": "4f8ebeee62ed3d85f1503f2e1616e86ddf2801bf4b7b522bf408e62a340f1cd4",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-14-duplicate-entries.md",
@@ -184,39 +198,47 @@
     },
     {
       "path": "rules/rule-16-customer-advance.md",
-      "sha256": "1e4a21f31f28477ac4fffb2c8ac4de5dd6a92379b0e0da4b820254f00d505eea",
-      "status": "draft",
+      "sha256": "18da79c22383419f6e8b36025d349b120aaef3c5952b704f036e49c17901275d",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-17-supplier-advance.md",
-      "sha256": "717c45a3cc9fde950d21317409f3204a94a7dbce8ffc70b37996f220058e581a",
-      "status": "draft",
+      "sha256": "9cf01b5d48baf42d1a0b820dfcdfc2265d4ebad473892e3cc7b5e77410d5955d",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-18-cheques-and-bounces.md",
-      "sha256": "c384f80bba2b99e89587c7db899822b186c1dd336e2fa37a61545512f6dc813a",
-      "status": "draft",
+      "sha256": "418ab9d9f9349f81970f9c1d30edf9ac318f1b26a741fba6bb9af6ef06cc79b7",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-19-staff-advance-and-salary.md",
-      "sha256": "582c8924ff56e707e73273007a21b76835ea651b8a1e3630d6c70154728ec4f7",
-      "status": "draft",
+      "sha256": "feef04deb6309f3e08173d9544883743133ac4bac5f18e9c4aa2a8eaec8b40aa",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-20-goods-taken-and-spoiled-stock.md",
@@ -250,8 +272,8 @@
     },
     {
       "viewer": "internal",
-      "sha256": "dc09f2974f5e92046a9ed4c4466c1ff7739944346fe056b7712ee65a9871262f",
-      "files": 11
+      "sha256": "7c9e1d44c3fa9d4a1e1ec3c51a96134ce1a1b26fd2452ebafac7e1b7860d7e71",
+      "files": 22
     }
   ]
 }

@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 9: Records are kept for six years (longer while a proceeding is pending)"
 description: The records behind every statement are kept for six years after the end of the tax year they relate to, kept in Pakistan, and kept longer while any proceeding is pending; a registered person making taxable supplies keeps its sales tax records for six years after the end of the tax period.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -13,6 +13,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** The records behind every statement - register photos, bills, bank and mobile money statements - are our own required list, not the list in the Income Tax Ordinance, 2001, s.174. We keep them for six years after the end of the tax year they relate to, and longer if any proceeding is pending, until it is finally decided. Records are kept in Pakistan. A registered person making taxable supplies keeps sales tax records at his business premises or registered office, in English or Urdu, in a form and manner that permits ready ascertainment of his tax liability during a tax period, and retains them for six years after the end of the tax period, or until any proceeding is finally decided. The six-year limitation does not apply to records pertaining to income, assets, expenses or transactions to which clause (ii) of sub-section (2) of section 111 applies.

@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 4: Stock bought is counted when paid, and shown as a part of that spend"
 description: Stock bought goes in "went out" in the month it is paid for; the separate stock line is a breakdown of part of that same spend, not an extra expense, and we do not count stock or value closing stock.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -13,6 +13,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** Stock bought is counted in "went out" in the month the money is paid. The separate "stock bought" line is a breakdown of part of that same "went out", not an extra expense, so it is not taken out of "what is left" a second time. We do not count stock or value closing stock.

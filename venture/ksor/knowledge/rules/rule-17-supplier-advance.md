@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 17: A supplier advance is went out when paid, inside the stock line as a sub-line"
 description: An advance paid to a supplier is counted in "went out" in the month it is paid, inside the stock purchase line as a sub-line "Stock advance"; when the goods arrive, only the memo changes and no amount is counted again.
-status: draft
+status: stable
 sources:
   - id: ito-2001
     resource: https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T09:22:56Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T09:22:56Z }
 ---
 
 **Rule.** An advance paid to a supplier is counted in "went out" in the month the money is paid, and it is shown inside the stock purchase line as a sub-line "Stock advance". When the goods arrive later, no amount is counted again: only the memo changes, noting that the stock advance became stock.

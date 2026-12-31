@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:264fa13c4dbd86349faba4f2e19bb77bab4fa5673ace4e70b820714fa05141d2",
+  "build_id": "sha256:5acf94e5cc2731a5178ea455237a3c69c48c1a5c230abc1950649e230e250a37",
   "ksor_version": "0.0.86",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "7ee0fb5d51041a2cd2eddaea251b638b61187b41",
+  "source_commit": "ddb8c32fee0c504e99add4514eb8679560476eb5",
   "dirty": true,
-  "as_of": "2026-12-31T07:41:50.490Z",
+  "as_of": "2026-12-31T07:59:20.299Z",
   "drafts": "hidden",
   "instance_sha256": "29845bf4aa1a08e3909d610c76489239fff67914bcc7794fa5a3343fc6ab9f88",
   "policy_sha256": "3b396e45b475e4443c7516a80559460ae23c8a83bfb65d2060484501fc34960e",
@@ -116,30 +116,36 @@
     },
     {
       "path": "rules/rule-10-own-account-transfers.md",
-      "sha256": "c836e3b721dc12f8bbc59d670e3945dec09e226d70b270d365673e841eb0dc29",
-      "status": "draft",
+      "sha256": "ffd8faad46cfd48d751925e555f824507803e8fe232a103f8f9aef1564d3cd3d",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-11-owner-puts-money-in.md",
-      "sha256": "2ceeded2e9eef5c0bb47177d02c14976a5be8ac0f9a8feb0ccff1891e636298a",
-      "status": "draft",
+      "sha256": "7c58d1fb62ba990f68dcbf3892084b61aee4c80782428e6355e48da6c942815c",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-12-loans-and-interest.md",
-      "sha256": "af14c3f683cf6918a97ea5e5abaa15b7bed71f892bc4db193759d42d70843dc4",
-      "status": "draft",
+      "sha256": "a295095cba1b64749edcbd7fa78695e9a8dbe9cbaab151fb2f0c80f4b949fa02",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-13-customer-and-supplier-returns.md",
@@ -152,21 +158,25 @@
     },
     {
       "path": "rules/rule-14-duplicate-entries.md",
-      "sha256": "c705324c83d1799aa5785db12a010e0ce2957e5e495805024b688e8c800388cc",
-      "status": "draft",
+      "sha256": "aafbf8c8c483819cdf76e9e11ad360ef8642c0781835e3e7b8160641f827fee9",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-15-shared-expense-two-shops.md",
-      "sha256": "d76114dc4d288904b7e7815545cdc56368fbcc54ae6ba007b2aec9a3c85dddd3",
-      "status": "draft",
+      "sha256": "ba9e6103db85cc03d1f812f207da75aa1648db7fc1434876fc59a14cd542baa2",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     },
     {
       "path": "rules/rule-16-customer-advance.md",
@@ -206,12 +216,14 @@
     },
     {
       "path": "rules/rule-20-goods-taken-and-spoiled-stock.md",
-      "sha256": "771f89746cc89d0b8f2c1f48b567fa0744f175fd96d7bfb58eaef8d0856b2119",
-      "status": "draft",
+      "sha256": "6521e8fb046e300f16d5681e7db0276e21aec507a76290bb60574a575a8a0ba7",
+      "status": "stable",
       "audience": [
         "internal"
       ],
-      "admitted": []
+      "admitted": [
+        "internal"
+      ]
     }
   ],
   "companions": [],
@@ -234,8 +246,8 @@
     },
     {
       "viewer": "internal",
-      "sha256": "71d21fbe6a1f272e738b11396fda1cdcd1fb0deb47634de8e47824c80ecc378f",
-      "files": 3
+      "sha256": "5aaadab123b2c71e835c167ea23e4cbc24f5b45de4580eb5bd2bd5f3a9559f3c",
+      "files": 9
     }
   ]
 }

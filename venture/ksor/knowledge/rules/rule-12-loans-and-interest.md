@@ -2,7 +2,7 @@
 type: Policy
 title: "Rule 12: Loans are separate lines, and interest or profit on a loan is a shop expense"
 description: A loan received and the loan principal repaid are separate lines, not "came in" and not a shop expense; interest or profit paid on the loan is a shop expense and goes in "went out".
-status: draft
+status: stable
 sources:
   - id: founder-judgment
     resource: "human:founder (founder), 2026-12-30T00:00:00Z"
@@ -10,6 +10,8 @@ sources:
 ksor:
   audience: [internal]
   owner: human:founder
+  approval: { by: "human:founder", at: 2026-12-31T07:58:35Z }
+generated: { by: "opencode/2.2.0", at: 2026-12-31T07:58:35Z }
 ---
 
 **Rule.** A loan received is not "came in" (not sales or income); it is a separate line, "Loan received". Repaying the loan's principal is not a shop expense; it is a separate line, "Loan repaid". Interest or profit paid on the loan is a shop expense and goes in "went out", on its own line, "Interest / profit on loan".
